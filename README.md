@@ -110,9 +110,6 @@ with rasterio.open("breaks.tif", "w", **prof) as dst:
 6. **Sensor harmonisation matters.** For example, with Roy et al. (2016) ETM+/TM → OLI coefficients,
    the intercepts make dark water look vegetated before 2013. Mask water (e.g. NDVI < 0 in any
    year) before using it as a reference.
-7. **Breaks often precede recorded dates.** The method dates when the index changed, which may be
-   earlier than an administrative or survey date (e.g. vegetation clearing before an official
-   "opening" year).
 
 ## Related methods
 
