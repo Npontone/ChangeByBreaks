@@ -107,9 +107,7 @@ with rasterio.open("breaks.tif", "w", **prof) as dst:
 4. **Relative, not absolute.** A change that affects the whole reference area at once is removed in
    step 2. What you choose as the reference defines what "no change" means.
 5. **Equal weighting of years.** A year composited from 2 scenes counts as much as one from 12.
-6. **Sensor harmonisation matters.** For example, with Roy et al. (2016) ETM+/TM → OLI coefficients,
-   the intercepts make dark water look vegetated before 2013. Mask water (e.g. NDVI < 0 in any
-   year) before using it as a reference.
+6. **Sensor harmonization matters.** It is a good idea to use something like LEOHS (Richardson et al., 2025) if you are using data from multiple sensors (especially Landsat).
 
 ## Related methods
 
@@ -126,6 +124,7 @@ in choosing between models by BIC.
 - Schwarz (1978). Estimating the dimension of a model. *Ann. Stat.* 6, 461–464.
 - Verbesselt et al. (2010). Detecting trend and seasonal changes in satellite image time series. *Remote Sens. Environ.* 114, 106–115.
 - Zhu & Woodcock (2014). Continuous change detection and classification (CCDC). *Remote Sens. Environ.* 144, 152–171.
+- Richardson et al. (2025). A tool for global and regional Landsat 7 and Landsat 8 cross-sensor harmonization. *Geocarto International* 40, 
 
 ## Author
 
