@@ -132,4 +132,4 @@ in choosing between models by BIC.
 
 ## Author
 
-Nicholas Pontone. If you use this, please get in touch about citation.
+Nicholas Pontone. Released under the MIT License (see `LICENSE`).

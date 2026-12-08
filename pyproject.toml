@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "Per-pixel single-break change detection in annual image time series by BIC model comparison"
 readme = "README.md"
 requires-python = ">=3.9"
+license = {text = "MIT"}
 dependencies = ["numpy>=1.20"]
 
 [project.optional-dependencies]
