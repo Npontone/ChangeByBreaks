@@ -2,10 +2,10 @@
 
 Per-pixel detection of a single abrupt change in annual image time series (e.g. Landsat NDVI),
 by comparing a "trend only" model with a "step + recovery" model using BIC (ΔBIC).
-For each pixel it returns whether there was a break, **when** it happened, **how big** the step was, and
+For each pixel it returns whether there was a break, when it happened, the magnitude of the step, and
 the **recovery rate** afterwards. No prior knowledge of where or when changes happened is needed.
 
-Pure NumPy and vectorised: about a million 40-year pixel series fit in seconds.
+Very fast. Pure NumPy and vectorized: about a million 40-year pixel series fit in seconds.
 
 ## Install
 
